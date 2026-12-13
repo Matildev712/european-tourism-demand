@@ -5,7 +5,7 @@ This project analyses monthly overnight stays of non-residents in 15 European co
 
 > Longitudinal Models · BSc in Data Science, ISCTE · 2026/27 · Group project (Beatriz Teixeira, Inês Reis, Leonor Neves and Matilde Valadas)
 >
-> **My contribution:** _to be added_
+> **My contribution:** wrote most of the code: data collection and preparation, panel data models and the SARIMA forecasts.
 
 ## Questions
 1. Are air passengers, hotel and restaurant prices (HICP) and the real effective exchange rate (REER) associated with tourism demand, after controlling for country differences and common time shocks?
